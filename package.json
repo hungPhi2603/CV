@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "gen": "npx md-to-pdf HP_CV_N.md --config-file config.json"
+  },
+  "devDependencies": {
+    "md-to-pdf": "^5.2.5"
+  }
+}

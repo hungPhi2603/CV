@@ -42,7 +42,6 @@
 ---
 
 ### **FPT Software**
-*Aug 2023 – Present*
 
 *   **Project 3: Multifunction Printer (MFP) Software Development** (*Aug 2024 – Present*)
     *   **Client:** A leading Japanese printer manufacturer.
@@ -67,7 +66,6 @@
     *   **Technologies:** Vuejs, Nuxtjs.
 
 ### **VinBigdata**
-*Sep 2022 – Aug 2023*
 
 *   **Project 1: Vinbase (Virtual Assistant Platform)**
     *   **Product:** A platform for building virtual assistants (Voicebot & Callbot).
@@ -80,7 +78,6 @@
     *   **Technologies:** Vuejs, Nuxtjs, Websocket, Cypress.io, SCSS, Python, Golang, Kafka, Ksqldb.
 
 ### **Sotatek**
-*Oct 2020 – Aug 2022*
 
 *   **Project 4: Japan Gym Operation Portal** (*May 2022 – Aug 2022*)
     *   **Client:** Japan.
@@ -110,7 +107,6 @@
     *   **Technologies:** Nuxtjs, PHP (Laravel), Socket.io, Redis, Agora, SCSS.
 
 ### **CTSoft Vietnam**
-*Oct 2019 – Jul 2020*
 
 *   **Project 2: i-quiz.vn**
     *   **Product:** An online exam platform for teachers and students.

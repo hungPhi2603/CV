@@ -1,0 +1,15 @@
+{
+  "stylesheet": "cv_style.css",
+  "pdf_options": {
+    "format": "A4",
+    "margin": {
+      "top": "1.5cm",
+      "bottom": "2cm",
+      "left": "1.5cm",
+      "right": "1.5cm"
+    },
+    "displayHeaderFooter": true,
+    "headerTemplate": "<div></div>",
+    "footerTemplate": "<div style=\"font-size: 10px; width: 100%; text-align: center; font-family: sans-serif; color: #888;\">Page <span class=\"pageNumber\"></span> of <span class=\"totalPages\"></span></div>"
+  }
+}
